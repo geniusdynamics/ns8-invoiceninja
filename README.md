@@ -36,8 +36,8 @@ EOF
 
 | Image | Version |
 |---|---|
-| `docker.io/mariadb` | `13.0.2` |
-| `docker.io/invoiceninja/invoiceninja` | `5.13.53` |
+| `docker.io/mariadb` | `13.1.2` |
+| `docker.io/invoiceninja/invoiceninja` | `5.14.1` |
 
 ## Network and access
 
